@@ -1,0 +1,17 @@
+Honeypot,Country,Region,IPv4,IPv6,Total Flows,Total Unique Src IPs,Total Bytes,Total Packets,TCP Flows,UDP Flows,ICMP Flows,ARP Flows,SCTP Flows,UDT Flows
+Honeypot-Cloud-DigitalOcean-Geo-1,Amsterdam,Europe,167.71.64.32,"fe80::9c9e:c8ff:fe14:62fc
+fe80::fc9e:c8ff:fe14:62fc","78,194","8,813","98,921,507","383,968","70,926","3,407","3,634",225,2,0
+Honeypot-Cloud-DigitalOcean-Geo-2,Bangalore,India,139.59.76.205,"fe80::5cfe:53ff:fe9d:9b2d
+fe80::fcfe:53ff:fe9d:9b2d","63,012","14,203","10,392,309","162,865","51,550","3,022","8,213",225,2,0
+Honeypot-Cloud-DigitalOcean-Geo-3,Frankfurt,Europe,167.99.141.164,"fe80::64e6:faff:fec2:e75a
+fe80::fce6:faff:fec2:e75a","712,585","21,594","71,240,825","833,038","72,725","634,812","4,812",226,2,8
+Honeypot-Cloud-DigitalOcean-Geo-4,London,Europe,159.65.26.180,"fe80::1006:e1ff:fea6:500f
+fe80::fc06:e1ff:fea6:500f","47,628","11,684","7,344,921","122,578","43,021","3,162","1,216",226,2,1
+Honeypot-Cloud-DigitalOcean-Geo-5,New York,North America,159.89.33.2,"fe80::8847:41ff:fec0:2b70
+fe80::fc47:41ff:fec0:2b70","45,418","11,197","8,518,962","138,640","41,865","2,792",533,225,2,1
+Honeypot-Cloud-DigitalOcean-Geo-6,San Francisco,North America,143.110.226.185,"fe80::c60:ecff:fe1f:95c1
+fe80::fc60:ecff:fe1f:95c1","41,267","9,644","6,254,595","101,125","36,611","2,772","1,657",225,2,0
+Honeypot-Cloud-DigitalOcean-Geo-7,Singapore,Asia,128.199.172.157,"fe80::8857:59ff:fef4:aa98
+fe80::fc57:59ff:fef4:aa98","62,083","16,525","10,640,622","176,483","57,308","3,158","1,390",224,3,0
+Honeypot-Cloud-DigitalOcean-Geo-8,Toronto,North America,165.22.232.124,"fe80::6c01:9ff:febe:d954
+fe80::fc01:9ff:febe:d954","71,339","11,618","10,636,242","167,483","65,115","2,827","3,170",225,2,0
